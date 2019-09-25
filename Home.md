@@ -1,0 +1,1 @@
+All theory and examples are presented in the [summary](https://github.com/djm87/Abaqus-J-integral/blob/master/Documentation/Summary.pdf) document.
